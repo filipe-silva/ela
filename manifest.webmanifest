@@ -1,0 +1,10 @@
+{
+  "name": "O meu plano 2027",
+  "short_name": "Plano 2027",
+  "lang": "pt-PT",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f4f8",
+  "theme_color": "#5b3f8c",
+  "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
